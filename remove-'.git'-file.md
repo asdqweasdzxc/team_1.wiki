@@ -1,6 +1,9 @@
 어떤 폴더 내에서 'git init' 을 실행하면, 그 폴더는 git의 버전 관리 대상이 되고, '.git' 파일이 생성된다. <br>
 
-파일이 안보여서 그렇지, 사실은 숨겨져 있다. 이럴 때는 git bash를 이용하여 .git 파일의 유무를 확인할 수 있다.
+파일이 안보여서 그렇지, 사실은 숨겨져 있다. 이럴 때는 CMD창에서 dir /a 또는 git bash를 이용하여 '.git' 파일의 유무를 확인할 수 있다.
+
+![image](https://user-images.githubusercontent.com/117049994/225497413-aea40168-437d-4940-84d8-7e92169c0ef8.png)
+
 
 ![image](https://user-images.githubusercontent.com/117049994/224897670-e3d3bb46-6051-4118-ba20-41c53fdd4e13.png)
 
