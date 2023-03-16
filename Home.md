@@ -1,4 +1,4 @@
-Welcome to the repository wiki!
+공개범위를 private -> public 으로 바꾸면서 Wiki 옮겼습니다. CodMeister -> asdqweasdzxc
 
 1. https://github.com/CodMeister/repository/wiki/How-to-create-Branch <br>
 브랜치 만들기
