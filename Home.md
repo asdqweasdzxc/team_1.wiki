@@ -1,21 +1,21 @@
-공개범위를 private -> public 으로 바꾸면서 Wiki 옮겼습니다. CodMeister -> asdqweasdzxc
+공개범위를 private -> public 으로 바꾸면서 Wiki 옮겼습니다. CodMeister/repository -> asdqweasdzxc/team_1
 
-1. https://github.com/asdqweasdzxc/repository/wiki/How-to-create-Branch <br>
+1. https://github.com/asdqweasdzxc/team_1/wiki/How-to-create-Branch <br>
 브랜치 만들기
 
-2. https://github.com/asdqweasdzxc/repository/wiki/How-to-change-Branch_name <br>
+2. https://github.com/asdqweasdzxc/team_1/wiki/How-to-change-Branch_name <br>
 브랜치 이름 바꾸기 main -> master
 
-3. https://github.com/asdqweasdzxc/repository/wiki/How-to-use-git&github-(add,-commit,-push) <br>
+3. https://github.com/asdqweasdzxc/team_1/wiki/How-to-use-git&github-(add,-commit,-push) <br>
 깃/깃헙 add, commit, push
 
-4. https://github.com/asdqweasdzxc/repository/wiki/How-to-use-git&github-(pull) <br>
+4. https://github.com/asdqweasdzxc/team_1/wiki/How-to-use-git&github-(pull) <br>
 깃/깃헙 pull
 
-5. https://github.com/asdqweasdzxc/repository/wiki/git-remote-origin-(regist,-check,-remove) <br>
+5. https://github.com/asdqweasdzxc/team_1/wiki/git-remote-origin-(regist,-check,-remove) <br>
 깃/깃헙 원격저장소 add, check, remove
 
-6. https://github.com/asdqweasdzxc/repository/wiki/git-pull-deepen(specific-directory-pull) <br>
+6. https://github.com/asdqweasdzxc/team_1/wiki/git-pull-deepen(specific-directory-pull) <br>
 깃/깃헙 특정 디렉토리만을 pull 해보자
 
 7. https://github.com/asdqweasdzxc/repository/wiki/git-stash-(git-pull-error) <br>
