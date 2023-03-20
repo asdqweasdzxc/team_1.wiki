@@ -18,8 +18,8 @@
 6. https://github.com/asdqweasdzxc/team_1/wiki/git-pull-deepen(specific-directory-pull) <br>
 깃/깃헙 특정 디렉토리만을 pull 해보자
 
-7. https://github.com/asdqweasdzxc/repository/wiki/git-stash-(git-pull-error) <br>
+7. https://github.com/asdqweasdzxc/team_1/wiki/git-stash-(git-pull-error) <br>
 git stash에 대해 알아보자 (git pull error)
 
-8. https://github.com/asdqweasdzxc/repository/wiki/remove-'.git'-file <br>
+8. https://github.com/asdqweasdzxc/team_1/wiki/remove-'.git'-file <br>
 .git 파일을 제거해보자! (해당 폴더를 버전관리 대상에서 제외)
