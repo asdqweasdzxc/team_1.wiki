@@ -15,7 +15,7 @@ js로 이동하자 (master) 라는 문구가 보인다. 이것이 현재 폴더 
 
 ![image](https://user-images.githubusercontent.com/117049994/224897927-ba5c7fba-ce37-4460-8392-e871ae82846d.png)
 
-이제 "rm -r .git" 을 입력하면 .git 파일을 제거할 수 있다. 혹시 파일을 제거할 것이냐고 물어보면 y + Enter 치면 제거가 완료될 것이다.
+이제 "rm -r .git", "rm -rf .git" 을 입력하면 .git 파일을 제거할 수 있다. 혹시 파일을 제거할 것이냐고 물어보면 y + Enter 치면 제거가 완료될 것이다.
 
 ![image](https://user-images.githubusercontent.com/117049994/224898248-c6538b1d-8682-4ba1-b55b-3fcb6b959223.png)
 
