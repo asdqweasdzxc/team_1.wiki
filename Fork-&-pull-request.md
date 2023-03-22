@@ -47,4 +47,12 @@ commit 을 완료한 후, 다시 master 브랜치로 돌아와서 당신이 새�
 
 그리고 원래 사용하던 원격 저장소에 push 해준다.
 
-다시 (이전에 fork 한, 방금 push한)원격저장소로 들어가보자
+다시 (이전에 fork 한, 방금 push한)나의 원격저장소로 들어가보자
+
+![image](https://user-images.githubusercontent.com/117049994/226812549-1e7582f6-13dd-49e4-88c2-d49dd648988c.png)
+
+풀 리퀘스트를 선택한다 (왼쪽 2번쨰)
+
+![image](https://user-images.githubusercontent.com/117049994/226812689-b61401e1-57fd-4058-9f60-4324e883a607.png)
+
+두개중에 한개를 누른다.
