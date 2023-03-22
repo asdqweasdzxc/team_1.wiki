@@ -23,3 +23,6 @@ git stash에 대해 알아보자 (git pull error)
 
 8. https://github.com/asdqweasdzxc/team_1/wiki/remove-'.git'-file <br>
 .git 파일을 제거해보자! (해당 폴더를 버전관리 대상에서 제외)
+
+9. https://github.com/asdqweasdzxc/team_1/wiki/Fork-&-pull-request <br>
+포크와 풀 리퀘스트
