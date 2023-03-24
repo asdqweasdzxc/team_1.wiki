@@ -9,7 +9,7 @@ context.xml의 최하단에 드래그한 내용 추가해주세요.
 
 ![image](https://user-images.githubusercontent.com/117049994/227435985-69bf765b-c2a2-44ae-b762-18320984eb22.png)
 
-    \<ResourceLink type="javax.sql.DataSource"
+    <ResourceLink type="javax.sql.DataSource"
                       name="aws/mysql"
                       global="aws/mysql" />
 
@@ -17,8 +17,8 @@ root-context의 jndi-lookup을 드래그한 내용으로 수정해주세요.
 
 ![image](https://user-images.githubusercontent.com/117049994/227437305-0e928c9d-0fe5-4f01-a009-bd79e45b571c.png)
 
-	\<!-- 데이터베이스 : mysql (aws) -->
-	\<jee:jndi-lookup 
+	<!-- 데이터베이스 : mysql (aws) -->
+	<jee:jndi-lookup 
 		id="dataSource" 
 		jndi-name="aws/mysql"
 		resource-ref="true"/>
