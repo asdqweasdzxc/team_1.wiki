@@ -31,3 +31,6 @@ git stash에 대해 알아보자 (git pull error)
 
 ## 
 ## Settings
+
+1. https://github.com/asdqweasdzxc/team_1/wiki/MySql-on-AWS <br>
+eclipse mysql 원격 저장소 사용하기
