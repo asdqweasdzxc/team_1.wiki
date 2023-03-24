@@ -1,5 +1,7 @@
 공개범위를 private -> public 으로 바꾸면서 Wiki 옮겼습니다. CodMeister/repository -> asdqweasdzxc/team_1
 
+## git&github
+
 1. https://github.com/asdqweasdzxc/team_1/wiki/How-to-create-Branch <br>
 브랜치 만들기
 
