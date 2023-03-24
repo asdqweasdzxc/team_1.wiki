@@ -1,6 +1,6 @@
 공개범위를 private -> public 으로 바꾸면서 Wiki 옮겼습니다. CodMeister/repository -> asdqweasdzxc/team_1
 
-## git&github
+## Git&Github
 
 1. https://github.com/asdqweasdzxc/team_1/wiki/How-to-create-Branch <br>
 브랜치 만들기
@@ -28,3 +28,6 @@ git stash에 대해 알아보자 (git pull error)
 
 9. https://github.com/asdqweasdzxc/team_1/wiki/Fork-&-pull-request <br>
 포크와 풀 리퀘스트
+
+
+## Settings
