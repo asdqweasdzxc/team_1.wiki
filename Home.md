@@ -30,7 +30,7 @@ git stash에 대해 알아보자 (git pull error)
 포크와 풀 리퀘스트
 
 ## 
-## Settings
+## AWS,Eclipse Settings
 
 1. https://github.com/asdqweasdzxc/team_1/wiki/MySql-on-AWS <br>
 eclipse로 아마존 웹 서버에 등록한 mysql 사용하기
