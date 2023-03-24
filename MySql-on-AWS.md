@@ -9,7 +9,7 @@ context.xml의 최하단에 드래그한 내용 추가해주세요.
 
 ![image](https://user-images.githubusercontent.com/117049994/227435985-69bf765b-c2a2-44ae-b762-18320984eb22.png)
 
-   \ <ResourceLink type="javax.sql.DataSource"
+    \<ResourceLink type="javax.sql.DataSource"
                       name="aws/mysql"
                       global="aws/mysql" />
 
