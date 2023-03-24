@@ -29,5 +29,5 @@ git stash에 대해 알아보자 (git pull error)
 9. https://github.com/asdqweasdzxc/team_1/wiki/Fork-&-pull-request <br>
 포크와 풀 리퀘스트
 
-
+## 
 ## Settings
