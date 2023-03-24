@@ -29,3 +29,14 @@ root-context의 jndi-lookup을 드래그한 내용으로 수정해주세요.
 		id="dataSource" 
 		jndi-name="aws/mysql"
 		resource-ref="true"/>
+
+pom.xml의 dependency에 mysql connector 8.0.32를 추가해주세요. 현재 사용하고 있는 우분투 22.04에서는 기존의 mysql 5.7보다는 8.0 버전을 권장하고 있습니다.
+
+![image](https://user-images.githubusercontent.com/117049994/227438479-c2fc05a2-5dd8-46b9-97ad-d50e7977826f.png)
+
+		<!-- 1-1. (AWS) mysql connector 8.0.32-->
+		<dependency>
+		    <groupId>mysql</groupId>
+		    <artifactId>mysql-connector-java</artifactId>
+		    <version>8.0.32</version>
+		</dependency>
