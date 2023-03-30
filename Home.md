@@ -37,3 +37,9 @@ eclipse로 아마존 웹 서버에 등록한 mysql 사용하기
 
 2. https://github.com/asdqweasdzxc/team_1/wiki/connect-aws-mysql-on-cmd <br>
 cmd 창으로 아마존 웹 서버에 등록한 mysql 사용하기
+
+##
+##
+
+1. https://github.com/asdqweasdzxc/team_1/wiki/Sang-In-Update-List <br>
+이상인 -  프로젝트 파일 업데이트 목록
