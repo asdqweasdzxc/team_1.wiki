@@ -1,4 +1,4 @@
-## https://drive.google.com/drive/folders/1le0yjGaEXDdBtJXG4Kru_iQj-80g8T-_
+## https://drive.google.com/drive/folders/1le0yjGaEXDdBtJXG4Kru_iQj-80g8T-_?usp=share_link
 ##
 
 공개범위를 private -> public 으로 바꾸면서 Wiki 옮겼습니다. CodMeister/repository -> asdqweasdzxc/team_1
